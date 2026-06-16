@@ -36,7 +36,7 @@ Especialista em aplicações para automação, com experiência em programação
 ## 📫 Contato
 
 <div>
-    <a href="https://github.com/JoaoSchmitt-Dev" target="_blank">
+    <a href="https://github.com/devrichardkotz" target="_blank">
         <img src="https://skillicons.dev/icons?i=github" width="45"/>
     </a>
     <a href="https://www.linkedin.com/in/richard-kotz-210306z" target="_blank">
