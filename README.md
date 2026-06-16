@@ -42,6 +42,9 @@ Especialista em aplicações para automação, com experiência em programação
     <a href="https://www.linkedin.com/in/richard-kotz-210306z" target="_blank">
         <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
     </a>
+    <a href="" target="_blank">
+        <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
+    </a>
 </div>
 
 
