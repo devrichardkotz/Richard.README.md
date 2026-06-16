@@ -17,7 +17,7 @@ Especialista em aplicações para automação, com experiência em programação
 
 ## 🧠 Tecnologias e Ferramentas
 
-[![My Skills](https://skillicons.dev/icons?i=java,python,,,git,github,vscode,)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,python,git,github,vscode,)](https://skillicons.dev)
 
 
 
