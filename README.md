@@ -39,7 +39,7 @@ Especialista em aplicações para automação, com experiência em programação
     <a href="https://github.com/JoaoSchmitt-Dev" target="_blank">
         <img src="https://skillicons.dev/icons?i=github" width="45"/>
     </a>
-    <a href="https://www.linkedin.com/in/richard-da-silva-kotz" target="_blank">
+    <a href="www.linkedin.com/in/richard-kotz-2559971a2" target="_blank">
         <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
     </a>
 </div>
